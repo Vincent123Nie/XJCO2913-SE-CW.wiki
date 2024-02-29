@@ -9,7 +9,6 @@
   - [Sprint 3](#sprint-3)
   - [Sprint 4](#sprint-4)
 - [Meeting Records](#meeting-records)
-- [Contributing](#contributing)
 - [License](#license)
 
 ## Introduction
@@ -75,9 +74,6 @@ Document key discussions, decisions, and action items from each meeting, along w
   - [ ] Action 1 (Responsible: @username, Due: YYYY-MM-DD)
   - [ ] Action 2 (Responsible: @username, Due: YYYY-MM-DD)
 - Attendance: @username1, @username2, ...
-
-## Contributing
-Provide guidelines for how others can contribute to the project, including instructions for submitting issues and pull requests.
 
 ## License
 GPL-3.0 license
