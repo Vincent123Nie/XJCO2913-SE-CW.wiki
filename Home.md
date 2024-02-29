@@ -80,4 +80,4 @@ Document key discussions, decisions, and action items from each meeting, along w
 Provide guidelines for how others can contribute to the project, including instructions for submitting issues and pull requests.
 
 ## License
-Specify the license under which your project is made available, with a link to the full license text.
+GPL-3.0 license
