@@ -82,15 +82,37 @@ All tasks have been completed successfully. Basic DB and backend structure have 
 
 ## Meeting Records
 
-### Meeting Date: YYYY-MM-DD
-- Participants: @username1, @username2, ...
+### Meeting Date: 2023-12-5
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: X30544
 - Key Points:
-  - Point 1
-  - Point 2
+  - Point 1：Decide project technology stack
+  - Point 2: Decide initial work distribution
 - Action Items:
-  - [ ] Action 1 (Responsible: @username, Due: YYYY-MM-DD)
-  - [ ] Action 2 (Responsible: @username, Due: YYYY-MM-DD)
-- Attendance: @username1, @username2, ...
+  - [ ] Action 1 Prepare for the first presentation
+- Attendance: Full attendance
+
+### Meeting Date: 2024-2-5
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: Online Tencent meeting
+- Key Points:
+  - Point 1: Discuss teacher's suggestions and caveats
+  - Point 2: Initialize project schedule
+  - Point 3: Decide sprint 1 objective and tasks.
+- Action Items:
+  - [ ] Action 1: Setup Github repository 
+  - [ ] Action 2: Start the development of sprint 1
+- Attendance: Full attendance
+
+### Meeting Date: 2024-2-29
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Key Points:
+  - Point 1: Share sprint 1 evolution
+  - Point 2: Discuss issues on team assessment
+- Action Items:
+  - [ ] Action 1: Document the project in Github Wiki
+  - [ ] Action 2: Complete individual questionnaire and complete team assessment
+- Attendance: Full attendance except Wang Shuhan (Sick leave)
 
 ## License
 GPL-3.0 license
