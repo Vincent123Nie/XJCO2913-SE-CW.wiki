@@ -104,8 +104,9 @@ All tasks have been completed successfully. Basic DB and backend structure have 
   - [ ] Action 2: Start the development of sprint 1
 - Attendance: Full attendance
 
-### Meeting Date: 2024-2-29
+### Meeting Date: 2024-2-28
 - Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: X30544
 - Key Points:
   - Point 1: Share sprint 1 evolution
   - Point 2: Discuss issues on team assessment
