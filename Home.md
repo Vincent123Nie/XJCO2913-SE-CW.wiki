@@ -40,7 +40,6 @@ Testing and Quality Assurance and Documentation: Wang Shuhan, Li Jinlin
 Initialize an overall framework for the project, try to achieve several basic functionalities.
 
 #### Tasks
-Break down the objectives into smaller, actionable tasks. Include assignees and deadlines.
 
 - [ ] Task 1 Setup the database.
 - [ ] Task 2 Configure the backend environment and connect to the database
@@ -82,7 +81,6 @@ All tasks have been completed successfully. Basic DB and backend structure have 
 ...
 
 ## Meeting Records
-Document key discussions, decisions, and action items from each meeting, along with attendance.
 
 ### Meeting Date: YYYY-MM-DD
 - Participants: @username1, @username2, ...
