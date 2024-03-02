@@ -32,6 +32,7 @@ Frontend: Wang Xingyu, Nie Haoyu
 Database Management: Nie Haoyu, Wang Shuhan  
 Testing and Quality Assurance and Documentation: Wang Shuhan, Li Jinlin
 ### Schedule
+![image](https://github.com/Vincent123Nie/XJCO2913-SE-CW/assets/118335114/75c39d8d-64c1-4fe2-bf57-f8c43709d37e)
 
 ## Sprints
 
