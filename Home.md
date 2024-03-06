@@ -49,7 +49,9 @@ Initialize an overall framework for the project, try to achieve several basic fu
 - [ ] Task 5 Implemented JWT token for login verification
 
 #### Outcome
-All tasks have been completed successfully. Basic DB and backend structure have been initialized. 
+All tasks have been completed successfully. Basic DB and backend structure have been initialized.  
+Below is an instance of sprint 1 implementation.  
+![_}~YO~Z97S3SUZQT9$ %1JK_tmb](https://github.com/Vincent123Nie/XJCO2913-SE-CW/assets/118335114/264a254c-4244-4a79-97aa-ff17ac3bf863)  
 
 ### Sprint 2
 #### Objectives
