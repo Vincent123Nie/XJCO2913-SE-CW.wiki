@@ -118,5 +118,51 @@ Below is an instance of sprint 1 implementation.
   - [ ] Action 2: Complete individual questionnaire and complete team assessment
 - Attendance: Full attendance except Wang Shuhan (Sick leave)
 
+### Meeting Date: 2024-3-7
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: X30515
+- Key Points:
+  - Point 1: Evaluate sprint1 progress
+  - Point 2: Recast requirement list 
+  - Point 3: Design page structure of client end.
+- Action Items:
+  - [ ] Action 1: Update Wiki record. Open a new page for requirement list.
+  - [ ] Action 2: Try to find suitable administrator frontend template
+- Attendance: Full attendance
+
+### Meeting Date: 2024-3-15
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: X30515
+- Key Points:
+  - Point 1: Evaluate and summary sprint 1 outcome
+  - Point 2: Recast requirement list 
+  - Point 3: Design page structure of client end.
+  - Point 3: Initilize sprint 2 progress & objectives
+- Action Items:
+  - [ ] Action 1: Initilize sprint 2 work distribution
+  - [ ] Action 2: Start development on frontend
+- Attendance: Full attendance
+
+### Meeting Date: 2024-3-24
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: X30515
+- Key Points:
+  - Point 1: Share sprint 2 progress
+  - Point 2: Prepare the presentation of sprint 1
+  - Point 3: Decide sprint 1 objective and tasks.
+- Action Items:
+  - [ ] Action 1: 
+- Attendance: Full attendance
+
+### Meeting Date: 2024-4-5
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: X30515
+- Key Points:
+  - Point 1: Evaluate and summary sprint 2 outcome
+  - Point 2: Prepare for the presentation of sprint 2
+- Action Items:
+  - [ ] Action 1: 
+- Attendance: Full attendance
+
 ## License
 GPL-3.0 license
