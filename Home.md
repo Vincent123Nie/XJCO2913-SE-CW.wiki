@@ -55,13 +55,17 @@ Below is an instance of sprint 1 implementation.
 
 ### Sprint 2
 #### Objectives
-...
+Achieve certain progress in backend, frontend and database. Achieve some key features like Baidu map API access. Implement a fundamental structure of administrator and client platforms. Complete interface document for convinence of future integration between backend and frontend.
 
 #### Tasks
-...
+- [ ] Task 1 Recast database structure basing on requirment list. 
+- [ ] Task 2 Implement backend functionality test.
+- [ ] Task 3 Complete interface document.
+- [ ] Task 4 Achieve the calling of Baidu map API from phone
+- [ ] Task 5 Implement fundamental frontend structure.
 
 #### Outcome
-...
+Database structure and interface document are constructed successfully. Backend testing goes well and some key techinical points are realized. Frontend has also achieved progress. 
 
 ### Sprint 3
 #### Objectives
@@ -123,8 +127,7 @@ Below is an instance of sprint 1 implementation.
 - Venue: X30515
 - Key Points:
   - Point 1: Evaluate sprint1 progress
-  - Point 2: Recast requirement list 
-  - Point 3: Design page structure of client end.
+  - Point 2: Design page structure of client end.
 - Action Items:
   - [ ] Action 1: Update Wiki record. Open a new page for requirement list.
   - [ ] Action 2: Try to find suitable administrator frontend template
@@ -149,9 +152,8 @@ Below is an instance of sprint 1 implementation.
 - Key Points:
   - Point 1: Share sprint 2 progress
   - Point 2: Prepare the presentation of sprint 1
-  - Point 3: Decide sprint 1 objective and tasks.
 - Action Items:
-  - [ ] Action 1: 
+  - [ ] Action 1: Learn how to use uni-app for app encapsulation.
 - Attendance: Full attendance
 
 ### Meeting Date: 2024-4-5
@@ -160,8 +162,9 @@ Below is an instance of sprint 1 implementation.
 - Key Points:
   - Point 1: Evaluate and summary sprint 2 outcome
   - Point 2: Prepare for the presentation of sprint 2
+  - Point 2: Initialize sprint 3 objective and work distribution.
 - Action Items:
-  - [ ] Action 1: 
+  - [ ] Action 1: Update Wiki record
 - Attendance: Full attendance
 
 ## License
