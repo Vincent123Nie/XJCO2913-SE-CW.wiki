@@ -65,7 +65,9 @@ Achieve certain progress in backend, frontend and database. Achieve some key fea
 - [ ] Task 5 Implement fundamental frontend structure.
 
 #### Outcome
-Database structure and interface document are constructed successfully. Backend testing goes well and some key techinical points are realized. Frontend has also achieved progress. 
+Database structure and interface document are constructed successfully. Backend testing goes well and some key techinical points are realized. Frontend has also achieved progress. Below is the DB structure after recasting.    
+<img width="324" alt="216728EFB3371285062AE3BE86039BAF" src="https://github.com/Vincent123Nie/XJCO2913-SE-CW/assets/118335114/2b790f5d-5adc-48db-a997-0142d1f41342">
+
 
 ### Sprint 3
 #### Objectives
