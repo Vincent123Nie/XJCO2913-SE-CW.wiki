@@ -173,5 +173,30 @@ The frontend for both the user app and management platform has been developed an
   - [ ] Action 1: Update Wiki record
 - Attendance: Full attendance
 
+### Meeting Date: 2024-4-12
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: X30515
+- Key Points:
+  - Point 1: Assess sprint 3 progress and discuss next steps.
+  - Point 2: Share challenges encountered in sprint 3 and brainstorm solutions.
+  - Point 3: Prepare for sprint 3 presentation and finalize presentation content.
+- Action Items:
+  - [ ] Action 1: Complete frontend integration with backend for user authentication.
+  - [ ] Action 2: Revise interface design based on feedback from initial testing.
+- Attendance: Full attendance except Mao Jiehong (Personal reason)
+
+### Meeting Date: 2024-4-19
+- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- Venue: X30515
+- Key Points:
+  - Point 1: Review sprint 3 outcomes and discuss adjustments for sprint 4.
+  - Point 2: Discuss user feedback and determine areas for improvement.
+  - Point 3: Plan additional functionalities to be implemented in sprint 4.
+- Action Items:
+  - [ ] Action 1: Document sprint 3 outcomes and update the project roadmap.
+  - [ ] Action 2: Prioritize user feedback for sprint 4 tasks.
+  - [ ] Action 3: Refactor database structure based on user requirements.
+- Attendance: Full attendance except Wang Xingyu (Family emergency)
+
 ## License
 GPL-3.0 license
