@@ -71,13 +71,17 @@ Database structure and interface document are constructed successfully. Backend 
 
 ### Sprint 3
 #### Objectives
-...
+Focus on the development and refinement of the frontend for both the user-side application and the management platform. Implement key frontend interfaces such as the homepage, lesson interface, activity interface, user personal interface, and membership recharge interface. Ensure successful backend integration with the login interface.
 
 #### Tasks
-...
+- [ ] Task 1 Complete frontend development for the user app, including the homepage, lesson interface, activity interface, and user personal interface.
+- [ ] Task 2 Implement the membership recharge interface with backend support for transaction processing.
+- [ ] Task 3 Integrate the user app's login interface with backend services to ensure smooth login and authentication processes.
+- [ ] Task 4 Refine the frontend of the management platform to enhance usability and interaction.
+- [ ] Task 5 Enhance backend functionality and complete additional interface documentation for new features.
 
 #### Outcome
-...
+The frontend for both the user app and management platform has been developed and refined successfully. Key interfaces on the user app are fully functional and aesthetically pleasing, providing a seamless user experience. Backend integration, particularly with the login interface, has been executed flawlessly, allowing for secure and efficient user authentication. The management platform's frontend has also seen significant improvements, making it more intuitive and easier to use for administrators. Additional backend functionalities have been documented, ensuring future development can proceed smoothly. Below is an example of the user app's homepage after the updates.
 
 ### Sprint 4
 #### Objectives
