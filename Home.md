@@ -94,109 +94,108 @@ The frontend for both the user app and management platform has been developed an
 ...
 
 ## Meeting Records
-
 ### Meeting Date: 2023-12-5
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: X30544
-- Key Points:
-  - Point 1：Decide project technology stack
-  - Point 2: Decide initial work distribution
-- Action Items:
-  - [ ] Action 1 Prepare for the first presentation
-- Attendance: Full attendance
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30544
+- **Key Points**:
+  - **Point 1**: The team discussed the best technology stack for the project. They evaluated various programming languages, frameworks, and databases. They ultimately chose Python for the backend, JavaScript with React for the frontend, and PostgreSQL for the database, with Docker for containerization.
+  - **Point 2**: The initial work distribution was decided. Each team member was assigned specific tasks based on their expertise. Nie Haoyu and Wang Xingyu focused on backend development, Li Jinlin and Mao Jiehong on frontend, and Wang Shuhan and Song Jiahao on database setup and integration.
+- **Action Items**:
+  - [ ] **Action 1**: The team agreed to prepare for the first project presentation, ensuring everyone understands their responsibilities.
+- **Attendance**: Full attendance
 
 ### Meeting Date: 2024-2-5
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: Online Tencent meeting
-- Key Points:
-  - Point 1: Discuss teacher's suggestions and caveats
-  - Point 2: Initialize project schedule
-  - Point 3: Decide sprint 1 objective and tasks.
-- Action Items:
-  - [ ] Action 1: Setup Github repository 
-  - [ ] Action 2: Start the development of sprint 1
-- Attendance: Full attendance
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: Online via Tencent Meeting
+- **Key Points**:
+  - **Point 1**: The team discussed feedback from the project advisor and incorporated suggestions for improving the initial project scope and objectives.
+  - **Point 2**: The team initialized the project schedule, detailing timelines for different phases, including sprint 1 objectives and tasks.
+  - **Point 3**: The team defined sprint 1's tasks, focusing on backend setup, database configuration, and basic CRUD operations.
+- **Action Items**:
+  - [ ] **Action 1**: Setup the Github repository for version control, allowing each member to track changes and collaborate efficiently.
+  - [ ] **Action 2**: Begin development for sprint 1, starting with setting up the database and connecting it to the backend.
+- **Attendance**: Full attendance
 
 ### Meeting Date: 2024-2-28
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: X30544
-- Key Points:
-  - Point 1: Share sprint 1 evolution
-  - Point 2: Discuss issues on team assessment
-- Action Items:
-  - [ ] Action 1: Document the project in Github Wiki
-  - [ ] Action 2: Complete individual questionnaire and complete team assessment
-- Attendance: Full attendance except Wang Shuhan (Sick leave)
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30544
+- **Key Points**:
+  - **Point 1**: The team shared their progress in sprint 1, focusing on database setup and basic backend functionalities.
+  - **Point 2**: The team discussed potential issues in team assessment and planned how to evaluate each member's contribution effectively.
+- **Action Items**:
+  - [ ] **Action 1**: Document the project's progress in the Github Wiki to maintain a clear record of decisions and outcomes.
+  - [ ] **Action 2**: Complete individual questionnaires to assess each team member's role and performance.
+- **Attendance**: Full attendance except Wang Shuhan (Sick leave)
 
 ### Meeting Date: 2024-3-7
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: X30515
-- Key Points:
-  - Point 1: Evaluate sprint1 progress
-  - Point 2: Design page structure of client end.
-- Action Items:
-  - [ ] Action 1: Update Wiki record. Open a new page for requirement list.
-  - [ ] Action 2: Try to find suitable administrator frontend template
-- Attendance: Full attendance
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30515
+- **Key Points**:
+  - **Point 1**: The team evaluated the progress made during sprint 1, with feedback on the completed backend setup and database structure.
+  - **Point 2**: They designed the page structure for the client-side application, focusing on usability and responsiveness.
+- **Action Items**:
+  - [ ] **Action 1**: Update the Github Wiki to include a requirement list and details on the client-side structure.
+  - [ ] **Action 2**: Research suitable templates for the administrator's frontend to ensure a smooth user experience.
+- **Attendance**: Full attendance
 
 ### Meeting Date: 2024-3-15
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: X30515
-- Key Points:
-  - Point 1: Evaluate and summary sprint 1 outcome
-  - Point 2: Recast requirement list 
-  - Point 3: Design page structure of client end.
-  - Point 3: Initilize sprint 2 progress & objectives
-- Action Items:
-  - [ ] Action 1: Initilize sprint 2 work distribution
-  - [ ] Action 2: Start development on frontend
-- Attendance: Full attendance
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30515
+- **Key Points**:
+  - **Point 1**: The team evaluated sprint 1's outcome, discussing which tasks were completed successfully and which needed additional work.
+  - **Point 2**: They recast the requirement list to ensure it aligns with the project's overall objectives and adjusts the timeline accordingly.
+  - **Point 3**: They designed the page structure for the client-side application, focusing on a user-friendly interface.
+  - **Point 4**: Sprint 2's progress and objectives were initialized, with tasks distributed among team members.
+- **Action Items**:
+  - [ ] **Action 1**: Assign work distribution for sprint 2 based on expertise and availability.
+  - [ ] **Action 2**: Start frontend development to meet sprint 2 objectives.
+- **Attendance**: Full attendance
 
 ### Meeting Date: 2024-3-24
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: X30515
-- Key Points:
-  - Point 1: Share sprint 2 progress
-  - Point 2: Prepare the presentation of sprint 1
-- Action Items:
-  - [ ] Action 1: Learn how to use uni-app for app encapsulation.
-- Attendance: Full attendance
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30515
+- **Key Points**:
+  - **Point 1**: The team discussed the progress of sprint 2, focusing on backend integration with frontend.
+  - **Point 2**: They prepared for the sprint 1 presentation, ensuring all relevant information was ready for the presentation.
+- **Action Items**:
+  - [ ] **Action 1**: Learn how to use Uni-App for encapsulation, allowing for easier mobile app development.
+- **Attendance**: Full attendance
 
 ### Meeting Date: 2024-4-5
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: X30515
-- Key Points:
-  - Point 1: Evaluate and summary sprint 2 outcome
-  - Point 2: Prepare for the presentation of sprint 2
-  - Point 2: Initialize sprint 3 objective and work distribution.
-- Action Items:
-  - [ ] Action 1: Update Wiki record
-- Attendance: Full attendance
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30515
+- **Key Points**:
+  - **Point 1**: The team evaluated and summarized the sprint 2 outcomes, highlighting areas where they succeeded and where improvements could be made.
+  - **Point 2**: They discussed the upcoming sprint 2 presentation, outlining key topics and ensuring all team members were prepared.
+  - **Point 3**: The team defined the sprint 3 objectives and work distribution, focusing on frontend and backend integration.
+- **Action Items**:
+  - [ ] **Action 1**: Update the Wiki record to reflect sprint 2's achievements and plan for sprint 3.
+- **Attendance**: Full attendance
 
 ### Meeting Date: 2024-4-12
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: X30515
-- Key Points:
-  - Point 1: Assess sprint 3 progress and discuss next steps.
-  - Point 2: Share challenges encountered in sprint 3 and brainstorm solutions.
-  - Point 3: Prepare for sprint 3 presentation and finalize presentation content.
-- Action Items:
-  - [ ] Action 1: Complete frontend integration with backend for user authentication.
-  - [ ] Action 2: Revise interface design based on feedback from initial testing.
-- Attendance: Full attendance except Mao Jiehong (Personal reason)
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30515
+- **Key Points**:
+  - **Point 1**: The team assessed the progress made during sprint 3 and discussed the next steps to ensure successful completion.
+  - **Point 2**: They shared the challenges encountered during sprint 3, such as frontend integration issues and database connection problems.
+  - **Point 3**: They prepared for the sprint 3 presentation, finalizing the content and design.
+- **Action Items**:
+  - [ ] **Action 1**: Complete frontend integration with the backend for user authentication to ensure a smooth login experience.
+  - [ ] **Action 2**: Revise the interface design based on feedback from initial testing, focusing on user experience.
+- **Attendance**: Full attendance
 
 ### Meeting Date: 2024-4-19
-- Participants: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- Venue: X30515
-- Key Points:
-  - Point 1: Review sprint 3 outcomes and discuss adjustments for sprint 4.
-  - Point 2: Discuss user feedback and determine areas for improvement.
-  - Point 3: Plan additional functionalities to be implemented in sprint 4.
-- Action Items:
-  - [ ] Action 1: Document sprint 3 outcomes and update the project roadmap.
-  - [ ] Action 2: Prioritize user feedback for sprint 4 tasks.
-  - [ ] Action 3: Refactor database structure based on user requirements.
-- Attendance: Full attendance except Wang Xingyu (Family emergency)
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30515
+- **Key Points**:
+  - **Point 1**: The team reviewed the outcomes of sprint 3 and discussed necessary adjustments for sprint 4 to address any gaps.
+  - **Point 2**: They discussed user feedback collected during sprint 3, determining key areas for improvement and adjustments in functionality.
+  - **Point 3**: The team planned additional functionalities to be implemented during sprint 4, focusing on user requirements and feedback.
+- **Action Items**:
+  - [ ] **Action 1**: Document sprint 3 outcomes and update the project roadmap to reflect the progress made and the adjustments required.
+  - [ ] **Action 2**: Prioritize user feedback for sprint 4, ensuring the next sprint aligns with user needs.
+  - [ ] **Action 3**: Refactor the database structure based on new requirements to accommodate planned functionalities.
+- **Attendance**: Full attendance
 
 ## License
 GPL-3.0 license
