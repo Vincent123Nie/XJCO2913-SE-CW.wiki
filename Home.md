@@ -98,137 +98,7 @@ Finalize and refine all previous functionalities and interfaces. Focus on thorou
 All system components are fully integrated and functioning without issues, providing a robust platform ready for deployment. Security checks have been completed, ensuring that the system is protected against common vulnerabilities. Performance optimizations have made the system faster and more responsive, enhancing the user experience. Comprehensive documentation is now available, aiding both users and administrators in navigating and maintaining the system efficiently. The system is now fully prepared for deployment, with all server settings and environmental configurations finalized.
 
 ## Meeting Records
-### Meeting Date: 2023-12-5
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30544
-- **Key Points**:
-  - **Point 1**: The team discussed the best technology stack for the project. They evaluated various programming languages, frameworks, and databases. They ultimately chose Python for the backend, JavaScript with React for the frontend, and PostgreSQL for the database, with Docker for containerization.
-  - **Point 2**: The initial work distribution was decided. Each team member was assigned specific tasks based on their expertise. Nie Haoyu and Wang Xingyu focused on backend development, Li Jinlin and Mao Jiehong on frontend, and Wang Shuhan and Song Jiahao on database setup and integration.
-- **Action Items**:
-  - [ ] **Action 1**: The team agreed to prepare for the first project presentation, ensuring everyone understands their responsibilities.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-2-5
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: Online via Tencent Meeting
-- **Key Points**:
-  - **Point 1**: The team discussed feedback from the project advisor and incorporated suggestions for improving the initial project scope and objectives.
-  - **Point 2**: The team initialized the project schedule, detailing timelines for different phases, including sprint 1 objectives and tasks.
-  - **Point 3**: The team defined sprint 1's tasks, focusing on backend setup, database configuration, and basic CRUD operations.
-- **Action Items**:
-  - [ ] **Action 1**: Setup the Github repository for version control, allowing each member to track changes and collaborate efficiently.
-  - [ ] **Action 2**: Begin development for sprint 1, starting with setting up the database and connecting it to the backend.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-2-28
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30544
-- **Key Points**:
-  - **Point 1**: The team shared their progress in sprint 1, focusing on database setup and basic backend functionalities.
-  - **Point 2**: The team discussed potential issues in team assessment and planned how to evaluate each member's contribution effectively.
-- **Action Items**:
-  - [ ] **Action 1**: Document the project's progress in the Github Wiki to maintain a clear record of decisions and outcomes.
-  - [ ] **Action 2**: Complete individual questionnaires to assess each team member's role and performance.
-- **Attendance**: Full attendance except Wang Shuhan (Sick leave)
-
-### Meeting Date: 2024-3-7
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30515
-- **Key Points**:
-  - **Point 1**: The team evaluated the progress made during sprint 1, with feedback on the completed backend setup and database structure.
-  - **Point 2**: They designed the page structure for the client-side application, focusing on usability and responsiveness.
-- **Action Items**:
-  - [ ] **Action 1**: Update the Github Wiki to include a requirement list and details on the client-side structure.
-  - [ ] **Action 2**: Research suitable templates for the administrator's frontend to ensure a smooth user experience.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-3-15
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30515
-- **Key Points**:
-  - **Point 1**: The team evaluated sprint 1's outcome, discussing which tasks were completed successfully and which needed additional work.
-  - **Point 2**: They recast the requirement list to ensure it aligns with the project's overall objectives and adjusts the timeline accordingly.
-  - **Point 3**: They designed the page structure for the client-side application, focusing on a user-friendly interface.
-  - **Point 4**: Sprint 2's progress and objectives were initialized, with tasks distributed among team members.
-- **Action Items**:
-  - [ ] **Action 1**: Assign work distribution for sprint 2 based on expertise and availability.
-  - [ ] **Action 2**: Start frontend development to meet sprint 2 objectives.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-3-24
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30515
-- **Key Points**:
-  - **Point 1**: The team discussed the progress of sprint 2, focusing on backend integration with frontend.
-  - **Point 2**: They prepared for the sprint 1 presentation, ensuring all relevant information was ready for the presentation.
-- **Action Items**:
-  - [ ] **Action 1**: Learn how to use Uni-App for encapsulation, allowing for easier mobile app development.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-4-5
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30515
-- **Key Points**:
-  - **Point 1**: The team evaluated and summarized the sprint 2 outcomes, highlighting areas where they succeeded and where improvements could be made.
-  - **Point 2**: They discussed the upcoming sprint 2 presentation, outlining key topics and ensuring all team members were prepared.
-  - **Point 3**: The team defined the sprint 3 objectives and work distribution, focusing on frontend and backend integration.
-- **Action Items**:
-  - [ ] **Action 1**: Update the Wiki record to reflect sprint 2's achievements and plan for sprint 3.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-4-12
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30515
-- **Key Points**:
-  - **Point 1**: The team assessed the progress made during sprint 3 and discussed the next steps to ensure successful completion.
-  - **Point 2**: They shared the challenges encountered during sprint 3, such as frontend integration issues and database connection problems.
-  - **Point 3**: They prepared for the sprint 3 presentation, finalizing the content and design.
-- **Action Items**:
-  - [ ] **Action 1**: Complete frontend integration with the backend for user authentication to ensure a smooth login experience.
-  - [ ] **Action 2**: Revise the interface design based on feedback from initial testing, focusing on user experience.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-4-19
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30515
-- **Key Points**:
-  - **Point 1**: The team reviewed the outcomes of sprint 3 and discussed necessary adjustments for sprint 4 to address any gaps.
-  - **Point 2**: They discussed user feedback collected during sprint 3, determining key areas for improvement and adjustments in functionality.
-  - **Point 3**: The team planned additional functionalities to be implemented during sprint 4, focusing on user requirements and feedback.
-- **Action Items**:
-  - [ ] **Action 1**: Document sprint 3 outcomes and update the project roadmap to reflect the progress made and the adjustments required.
-  - [ ] **Action 2**: Prioritize user feedback for sprint 4, ensuring the next sprint aligns with user needs.
-  - [ ] **Action 3**: Refactor the database structure based on new requirements to accommodate planned functionalities.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-4-25
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30515
-- **Key Points**:
-  - **Point 1**: The team reviewed the initial progress made in sprint 4, focusing on refining and debugging key functionalities based on feedback.
-  - **Point 2**: They discussed the integration of additional security features, including advanced encryption for data transmission and storage.
-  - **Point 3**: The team assessed the effectiveness of the new database structure, ensuring it supports the enhanced functionalities without impacting performance.
-- **Action Items**:
-  - [ ] **Action 1**: Implement advanced encryption methods to enhance security.
-  - [ ] **Action 2**: Test and validate the new database structure for performance and scalability.
-  - [ ] **Action 3**: Prepare a detailed progress report for the upcoming sprint 4 mid-review presentation.
-- **Attendance**: Full attendance
-
-### Meeting Date: 2024-5-3
-- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
-- **Venue**: X30515
-- **Key Points**:
-  - **Point 1**: The team conducted a mid-sprint review of sprint 4, evaluating the status of tasks and identifying any delays or blockers.
-  - **Point 2**: Feedback from the user testing sessions was discussed, with particular attention to usability issues and feature requests.
-  - **Point 3**: Plans were made for the final phase of sprint 4, including final testing, documentation updates, and preparation for the final project presentation.
-- **Action Items**:
-  - [ ] **Action 1**: Address usability issues identified during user testing to enhance the user experience.
-  - [ ] **Action 2**: Finalize all sprint 4 tasks, focusing on rigorous testing and quality assurance.
-  - [ ] **Action 3**: Update documentation to reflect all changes and enhancements made during sprint 4.
-- **Attendance**: Full attendance
-
-
-### **Meeting 1**
+### Meeting 1
 
 **Date:** 2023-12-05  
 **Start Time:** 14:00  
@@ -259,7 +129,7 @@ All system components are fully integrated and functioning without issues, provi
 
 ---
 
-### **Meeting 2**
+### Meeting 2
 
 **Date:** 2024-02-05  
 **Start Time:** 14:00  
@@ -291,7 +161,7 @@ All system components are fully integrated and functioning without issues, provi
 
 ---
 
-### **Meeting 3**
+### Meeting 3
 
 **Date:** 2024-02-28  
 **Start Time:** 14:30  
@@ -321,7 +191,9 @@ All system components are fully integrated and functioning without issues, provi
    **Time:** 14:30  
    **Location:** X30544
 
-### **Meeting 4**
+---
+
+### Meeting 4
 
 **Date:** 2024-03-07  
 **Start Time:** 14:00  
@@ -353,7 +225,7 @@ All system components are fully integrated and functioning without issues, provi
 
 ---
 
-### **Meeting 5**
+### Meeting 5
 
 **Date:** 2024-03-15  
 **Start Time:** 14:00  
@@ -385,7 +257,7 @@ All system components are fully integrated and functioning without issues, provi
 
 ---
 
-### **Meeting 6**
+### Meeting 6
 
 **Date:** 2024-03-24  
 **Start Time:** 14:00  
@@ -414,7 +286,9 @@ All system components are fully integrated and functioning without issues, provi
    **Time:** 14:00  
    **Location:** X30515
 
-### **Meeting 7**
+---
+
+### Meeting 7
 
 **Date:** 2024-04-05  
 **Start Time:** 14:00  
@@ -446,7 +320,7 @@ All system components are fully integrated and functioning without issues, provi
 
 ---
 
-### **Meeting 8**
+### Meeting 8
 
 **Date:** 2024-04-12  
 **Start Time:** 14:00  
@@ -479,7 +353,7 @@ All system components are fully integrated and functioning without issues, provi
 
 ---
 
-### **Meeting 9**
+### Meeting 9
 
 **Date:** 2024-04-19  
 **Start Time:** 14:00  
@@ -511,7 +385,9 @@ All system components are fully integrated and functioning without issues, provi
    **Time:** 14:00  
    **Location:** X30515
 
-### **Meeting 10**
+---
+
+### Meeting 10
 
 **Date:** 2024-04-25  
 **Start Time:** 14:00  
@@ -545,7 +421,7 @@ All system components are fully integrated and functioning without issues, provi
 
 ---
 
-### **Meeting 11**
+### Meeting 11
 
 **Date:** 2024-05-03  
 **Start Time:** 14:00  
