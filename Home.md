@@ -321,6 +321,261 @@ All system components are fully integrated and functioning without issues, provi
    **Time:** 14:30  
    **Location:** X30544
 
+### **Meeting 4**
+
+**Date:** 2024-03-07  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30515  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Song Jiahao  
+**Minutes:** Mao Jiehong  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the progress on documentation and individual assessments, and the feedback from the previous sprint review.
+
+2. **Discussion Issues**  
+   (1) Evaluate the technical achievements and feedback on the backend setup and database from sprint 1.  
+   (2) Design page structure for the client-side application with a focus on usability and responsiveness.
+
+3. **Actions Arising**  
+   | Date      | Action                                         | Who            | When                | Status       |
+   |-----------|------------------------------------------------|----------------|---------------------|--------------|
+   | 2024-03-07| Update the Github Wiki with new client-side structure details | All Members    | Until next meeting  | To be completed |
+   | 2024-03-07| Research suitable templates for the administrator frontend | Li Jinlin      | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-03-15  
+   **Time:** 14:00  
+   **Location:** X30515
+
+---
+
+### **Meeting 5**
+
+**Date:** 2024-03-15  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30515  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Wang Shuhan  
+**Minutes:** Wang Xingyu  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the initial client-side design decisions and the action items regarding the Github Wiki updates and template research.
+
+2. **Discussion Issues**  
+   (1) Evaluate the overall outcome of sprint 1 and discuss necessary adjustments.  
+   (2) Plan and initialize sprint 2, focusing on frontend development and revised timelines.
+
+3. **Actions Arising**  
+   | Date      | Action                                 | Who                | When                | Status       |
+   |-----------|----------------------------------------|--------------------|---------------------|--------------|
+   | 2024-03-15| Assign tasks for sprint 2 based on expertise | All Members        | Until next meeting  | To be completed |
+   | 2024-03-15| Start frontend development for sprint 2 | Nie Haoyu, Li Jinlin| Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-03-24  
+   **Time:** 14:00  
+   **Location:** X30515
+
+---
+
+### **Meeting 6**
+
+**Date:** 2024-03-24  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30515  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Li Jinlin  
+**Minutes:** Song Jiahao  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the commencement of sprint 2's tasks and the progress on frontend development.
+
+2. **Discussion Issues**  
+   (1) Discuss the integration of backend and frontend in sprint 2.  
+   (2) Prepare for the presentation of sprint 1's outcomes.
+
+3. **Actions Arising**  
+   | Date      | Action                                  | Who            | When                | Status       |
+   |-----------|-----------------------------------------|----------------|---------------------|--------------|
+   | 2024-03-24| Learn and implement Uni-App for mobile app development | Mao Jiehong      | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-04-07  
+   **Time:** 14:00  
+   **Location:** X30515
+
+### **Meeting 7**
+
+**Date:** 2024-04-05  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30515  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Wang Shuhan  
+**Minutes:** Nie Haoyu  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the action items and progress from the last meeting concerning Uni-App implementation and sprint 1 presentation preparations.
+
+2. **Discussion Issues**  
+   (1) Evaluate and summarize the outcomes of sprint 2.  
+   (2) Discuss the preparation for the upcoming sprint 2 presentation.  
+   (3) Define the objectives and work distribution for sprint 3 with a focus on frontend and backend integration.
+
+3. **Actions Arising**  
+   | Date      | Action                                    | Who            | When                | Status       |
+   |-----------|-------------------------------------------|----------------|---------------------|--------------|
+   | 2024-04-05| Update the Wiki with sprint 2 outcomes and sprint 3 plans | All Members    | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-04-12  
+   **Time:** 14:00  
+   **Location:** X30515
+
+---
+
+### **Meeting 8**
+
+**Date:** 2024-04-12  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30515  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Mao Jiehong  
+**Minutes:** Song Jiahao  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the updates to the Wiki and preparations for sprint 2 presentation.
+
+2. **Discussion Issues**  
+   (1) Assess progress during sprint 3 and plan next steps.  
+   (2) Share challenges encountered with frontend integration and database connections.  
+   (3) Prepare for the sprint 3 presentation, finalizing content and design.
+
+3. **Actions Arising**  
+   | Date      | Action                                         | Who                | When                | Status       |
+   |-----------|------------------------------------------------|--------------------|---------------------|--------------|
+   | 2024-04-12| Complete frontend integration with backend     | Li Jinlin, Mao Jiehong | Until next meeting  | To be completed |
+   | 2024-04-12| Revise interface design based on testing feedback | Wang Xingyu      | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-04-19  
+   **Time:** 14:00  
+   **Location:** X30515
+
+---
+
+### **Meeting 9**
+
+**Date:** 2024-04-19  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30515  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Li Jinlin  
+**Minutes:** Wang Xingyu  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the progress on frontend integration and interface design revisions.
+
+2. **Discussion Issues**  
+   (1) Review outcomes of sprint 3 and discuss necessary adjustments for sprint 4.  
+   (2) Discuss user feedback from sprint 3 to determine areas for improvement.  
+   (3) Plan additional functionalities for sprint 4 based on user feedback and requirements.
+
+3. **Actions Arising**  
+   | Date      | Action                                  | Who                | When                | Status       |
+   |-----------|-----------------------------------------|--------------------|---------------------|--------------|
+   | 2024-04-19| Document sprint 3 outcomes and update project roadmap | All Members        | Until next meeting  | To be completed |
+   | 2024-04-19| Prioritize user feedback for sprint 4 planning  | Nie Haoyu          | Until next meeting  | To be completed |
+   | 2024-04-19| Refactor database structure for new functionalities | Wang Shuhan       | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-04-26  
+   **Time:** 14:00  
+   **Location:** X30515
+
+### **Meeting 10**
+
+**Date:** 2024-04-25  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30515  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Nie Haoyu  
+**Minutes:** Mao Jiehong  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the actions taken on documenting sprint 3 outcomes, prioritizing user feedback, and refactoring the database structure.
+
+2. **Discussion Issues**  
+   (1) Review initial progress in sprint 4, focusing on refining and debugging key functionalities.  
+   (2) Discuss the integration of advanced encryption for data transmission and storage.  
+   (3) Assess the new database structure's effectiveness in supporting enhanced functionalities.
+
+3. **Actions Arising**  
+   | Date      | Action                                      | Who                | When                | Status       |
+   |-----------|---------------------------------------------|--------------------|---------------------|--------------|
+   | 2024-04-25| Implement advanced encryption methods       | Wang Xingyu        | Until next meeting  | To be completed |
+   | 2024-04-25| Test and validate new database structure    | Song Jiahao        | Until next meeting  | To be completed |
+   | 2024-04-25| Prepare progress report for mid-review      | Li Jinlin          | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-05-03  
+   **Time:** 14:00  
+   **Location:** X30515
+
+---
+
+### **Meeting 11**
+
+**Date:** 2024-05-03  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30515  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Wang Shuhan  
+**Minutes:** Wang Xingyu  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the progress on implementing encryption methods, testing the new database structure, and preparing the sprint 4 mid-review report.
+
+2. **Discussion Issues**  
+   (1) Conduct a mid-sprint review of sprint 4 to evaluate task status and identify any issues.  
+   (2) Discuss feedback from user testing, focusing on usability issues and feature requests.  
+   (3) Plan the final phase of sprint 4, including testing, documentation updates, and preparation for the final project presentation.
+
+3. **Actions Arising**  
+   | Date      | Action                                      | Who                | When                | Status       |
+   |-----------|---------------------------------------------|--------------------|---------------------|--------------|
+   | 2024-05-03| Address usability issues from user testing  | Mao Jiehong        | Until next meeting  | To be completed |
+   | 2024-05-03| Finalize all tasks for sprint 4             | All Members        | Until next meeting  | To be completed |
+   | 2024-05-03| Update documentation for sprint 4           | Nie Haoyu          | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-05-10  
+   **Time:** 14:00  
+   **Location:** X30515
 
 ## License
 GPL-3.0 license
