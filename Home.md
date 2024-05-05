@@ -282,7 +282,7 @@ All system components are fully integrated and functioning without issues, provi
    | 2024-03-24| Learn and implement Uni-App for mobile app development | Mao Jiehong      | Until next meeting  | To be completed |
 
 4. **Date and Time of Next Meeting**  
-   **Date:** 2024-04-07  
+   **Date:** 2024-04-05  
    **Time:** 14:00  
    **Location:** X30515
 
@@ -381,7 +381,7 @@ All system components are fully integrated and functioning without issues, provi
    | 2024-04-19| Refactor database structure for new functionalities | Wang Shuhan       | Until next meeting  | To be completed |
 
 4. **Date and Time of Next Meeting**  
-   **Date:** 2024-04-26  
+   **Date:** 2024-04-25  
    **Time:** 14:00  
    **Location:** X30515
 
@@ -449,9 +449,9 @@ All system components are fully integrated and functioning without issues, provi
    | 2024-05-03| Update documentation for sprint 4           | Nie Haoyu          | Until next meeting  | To be completed |
 
 4. **Date and Time of Next Meeting**  
-   **Date:** 2024-05-10  
-   **Time:** 14:00  
-   **Location:** X30515
+   **Date:** -
+   **Time:** -
+   **Location:** -
 
 ## License
 GPL-3.0 license
