@@ -227,5 +227,100 @@ All system components are fully integrated and functioning without issues, provi
   - [ ] **Action 3**: Update documentation to reflect all changes and enhancements made during sprint 4.
 - **Attendance**: Full attendance
 
+
+### **Meeting 1**
+
+**Date:** 2023-12-05  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** X30544  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Nie Haoyu  
+**Minutes:** Wang Xingyu  
+
+1. **Review of Minutes of Last Meeting**  
+   This is the first meeting.
+
+2. **Discussion Issues**  
+   (1) Evaluate the best technology stack for the project, including programming languages and frameworks.  
+   (2) Decide the initial work distribution and task assignments among team members.
+
+3. **Actions Arising**  
+   | Date      | Action                                       | Who            | When                | Status       |
+   |-----------|----------------------------------------------|----------------|---------------------|--------------|
+   | 2023-12-05| Prepare for the first project presentation   | All Members    | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-02-05  
+   **Time:** 14:00  
+   **Location:** Online via Tencent Meeting
+
+---
+
+### **Meeting 2**
+
+**Date:** 2024-02-05  
+**Start Time:** 14:00  
+**End Time:** 15:00  
+**Location:** Online via Tencent Meeting  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** None  
+**Absent without Apologies:** None  
+**Chair:** Mao Jiehong  
+**Minutes:** Li Jinlin  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the selection of technology stack and initial task assignments.
+
+2. **Discussion Issues**  
+   (1) Incorporate feedback from project advisor to refine project scope.  
+   (2) Initialize the project schedule and detail timelines for sprint 1.
+
+3. **Actions Arising**  
+   | Date      | Action                                  | Who            | When                | Status       |
+   |-----------|-----------------------------------------|----------------|---------------------|--------------|
+   | 2024-02-05| Setup the Github repository             | All Members    | Until next meeting  | To be completed |
+   | 2024-02-05| Start development for sprint 1          | All Members    | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-02-28  
+   **Time:** 14:30  
+   **Location:** X30544
+
+---
+
+### **Meeting 3**
+
+**Date:** 2024-02-28  
+**Start Time:** 14:30  
+**End Time:** 15:30  
+**Location:** X30544  
+**Present:** Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao  
+**Absent with apologies:** Wang Shuhan (Sick leave)  
+**Absent without Apologies:** None  
+**Chair:** Wang Xingyu  
+**Minutes:** Nie Haoyu  
+
+1. **Review of Minutes of Last Meeting**  
+   Reviewed the progress on the Github setup and initial tasks for sprint 1.
+
+2. **Discussion Issues**  
+   (1) Share progress on database setup and basic backend functionalities.  
+   (2) Discuss evaluation methods for team member contributions.
+
+3. **Actions Arising**  
+   | Date      | Action                                       | Who                | When                | Status       |
+   |-----------|----------------------------------------------|--------------------|---------------------|--------------|
+   | 2024-02-28| Document progress in the Github Wiki         | Mao Jiehong        | Until next meeting  | To be completed |
+   | 2024-02-28| Setup individual performance assessments     | Wang Xingyu        | Until next meeting  | To be completed |
+
+4. **Date and Time of Next Meeting**  
+   **Date:** 2024-03-07  
+   **Time:** 14:30  
+   **Location:** X30544
+
+
 ## License
 GPL-3.0 license
