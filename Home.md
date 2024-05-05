@@ -201,5 +201,31 @@ All system components are fully integrated and functioning without issues, provi
   - [ ] **Action 3**: Refactor the database structure based on new requirements to accommodate planned functionalities.
 - **Attendance**: Full attendance
 
+### Meeting Date: 2024-4-25
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30515
+- **Key Points**:
+  - **Point 1**: The team reviewed the initial progress made in sprint 4, focusing on refining and debugging key functionalities based on feedback.
+  - **Point 2**: They discussed the integration of additional security features, including advanced encryption for data transmission and storage.
+  - **Point 3**: The team assessed the effectiveness of the new database structure, ensuring it supports the enhanced functionalities without impacting performance.
+- **Action Items**:
+  - [ ] **Action 1**: Implement advanced encryption methods to enhance security.
+  - [ ] **Action 2**: Test and validate the new database structure for performance and scalability.
+  - [ ] **Action 3**: Prepare a detailed progress report for the upcoming sprint 4 mid-review presentation.
+- **Attendance**: Full attendance
+
+### Meeting Date: 2024-5-3
+- **Participants**: Li Jinlin, Mao Jiehong, Nie Haoyu, Wang Xingyu, Wang Shuhan, Song Jiahao
+- **Venue**: X30515
+- **Key Points**:
+  - **Point 1**: The team conducted a mid-sprint review of sprint 4, evaluating the status of tasks and identifying any delays or blockers.
+  - **Point 2**: Feedback from the user testing sessions was discussed, with particular attention to usability issues and feature requests.
+  - **Point 3**: Plans were made for the final phase of sprint 4, including final testing, documentation updates, and preparation for the final project presentation.
+- **Action Items**:
+  - [ ] **Action 1**: Address usability issues identified during user testing to enhance the user experience.
+  - [ ] **Action 2**: Finalize all sprint 4 tasks, focusing on rigorous testing and quality assurance.
+  - [ ] **Action 3**: Update documentation to reflect all changes and enhancements made during sprint 4.
+- **Attendance**: Full attendance
+
 ## License
 GPL-3.0 license
